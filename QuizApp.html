@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="quizapp.css">
+</head>
+<body>
+  <div id="blur-screen"></div>
+  <div class="confirmbox">
+    <h3>Are u sure u want to submit?</h3>
+    <div class="confirm-btns">
+      <button id="yesBtn">Yes</button>
+      <button id="noBtn">No</button>
+    </div>
+  </div>
+  <div id="quiz-container">
+    <div id="result">
+      <h1 id="showmarks"></h1>
+      <button id="viewans">view my answers</button>
+    </div>
+    <div id="landingPage">
+      <h1 id="hS">
+      Start the assesment
+      </h1>
+    <button id="start-quiz">Start Quiz</button>
+    </div>
+    <div id="quizbody">
+      <div class="timer"></div>
+      <table id="Qtable">
+        <tr id="qnline">
+          <td id="qn-no"></td>
+          <td id="qn"></td>
+        </tr>
+        <tr id="divider">
+          <td><hr></td>
+          <td><hr></td>
+        </tr>            
+
+        <tr>
+          <td><hr></td>
+          <td><hr></td>
+        </tr>
+      </table>
+      <div id="btns">
+        <button class="prev">Prev</button>
+        <button id="next">Next</button>        
+      </div>
+     
+
+      
+    </div>
+    <div id="QGrid">
+      <div class="gridHeading">
+        Questions: 
+      </div>
+      <hr>
+      <div class="qContainer">        
+      </div>
+      <hr>
+      <div class="submit-Section">
+        <div id="clrs">
+          <div id="correct">correct</div>
+          <div id="wrong">wrong</div>
+          <div id="not-attempted">not attempted</div>
+        </div>
+        <button id="submit">Submit</button>
+      </div>
+    </div>
+     
+
+  </div>
+
+  <script src="app2.js"></script>
+</body>
+</html>
